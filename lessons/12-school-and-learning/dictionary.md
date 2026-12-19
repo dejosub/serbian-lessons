@@ -279,3 +279,7 @@ Contains all taught vocabulary from Lessons 1–12. Use the “First” column t
 | Ne razumem. Polako, molim. | Не разумем. Полако, молим. | I don’t understand. Slowly, please. | 12 |
 | Možeš li da mi pomogneš? | Можеш ли да ми помогнеш? | Can you help me? informal | 12 |
 | Naravno! | Наравно! | Of course! | 12 |
+| ptica | птица | bird | 12 |
+| noć | ноћ | night | 12 |
+| loviti | ловити | to hunt; to catch | 12 |
+| kupati se | купати се | to bathe; to swim | 12 |

@@ -153,6 +153,44 @@ Retell Marko’s school day: у осам → тешка торба → ћири�
 1. **Help Luka with his homework:** Лука (9) speaks only Serbian. He asks `Можеш ли да ми помогнеш?`—answer `Наравно!` He asks what words mean, and you ask him how to say things: `Шта значи ...?` · `Како се каже ... на српском?` When he speaks too fast: `Не разумем. Полако, молим.`
 2. **First day at a Serbian course (Ви):** Introduce yourself to your `професорка`. Say what you already read, write, and learn (`Читам ...`, `Пишем ...`, `Учим ...`), ask how to say two things and what one word means, and slow her down politely: `Можете ли да поновите? Полако, молим.`
 
+## Песма · Song — Лепа протина кћи
+
+Ђорђе Балашевић · *Đorđe Balašević*. Listen first, then read along. These few lines open the song.
+
+> Још сам био сасвим млад,<br>
+> неке барске птице сам ловио тад,<br>
+> кад је дошла да се купа<br>
+> лепа протина кћи.
+>
+> Није знала где сам ја,<br>
+> да је гледам кришом<br>
+> кроз трску и шаш,<br>
+> а преко реке<br>
+> ноћ је пала као плашт.
+
+In Latin: *Još sam bio sasvim mlad, / neke barske ptice sam lovio tad, / kad je došla da se kupa / lepa protina kći. / Nije znala gde sam ja, / da je gledam krišom / kroz trsku i šaš, / a preko reke / noć je pala kao plašt.*
+
+Song words — for understanding. Only four are worth keeping, and they are in your flash cards: `птица` · *ptica* (bird), `ноћ` · *noć* (night), `ловити` · *loviti* (to hunt), `купати се` · *kupati se* (to bathe, to swim).
+
+| Serbian | Latin | English / note |
+|---|---|---|
+| сасвим | *sasvim* | quite, completely |
+| барске птице | *barske ptice* | marsh birds (`бара` — pond, marsh; `птица` — bird) |
+| ловио (ловити) | *lovio (loviti)* | hunted (to hunt) |
+| тад | *tad* | then, at that time |
+| дошла | *došla* | (she) came |
+| да се купа | *da se kupa* | to bathe, to swim |
+| протина кћи | *protina kći* | the archpriest’s daughter: `прота` + `-ин` (like `мамин`); `кћи` is an old, poetic word for `ћерка` |
+| кришом | *krišom* | secretly |
+| кроз трску и шаш | *kroz trsku i šaš* | through the reeds and sedge |
+| преко реке | *preko reke* | across the river |
+| ноћ је пала | *noć je pala* | night fell |
+| као плашт | *kao plašt* | like a cloak |
+
+1. Which verbs are **now** (`гледам`, `купа`) and which are **then** (`био`, `ловио`, `дошла`, `знала`, `пала`)? Which group from today’s grammar are `гледам` and `купа`?
+2. `Ко прича? Шта ради? Ко долази?` · *Ko priča? Šta radi? Ko dolazi?* — Who is telling the story? What is he doing? Who comes?
+3. `Да ли ти се свиђа песма? Зашто?` · *Da li ti se sviđa pesma? Zašto?* — Do you like the song? Why?
+
 ## Cultural note
 
 Serbian children learn Cyrillic first, in first grade, and Latin soon after, so most adults read both scripts without thinking about it. Grades run from 1 to 5: `петица` (5) is excellent and `јединица` (1) means failing—so a Serbian “five” is the best you can get. Primary school (`основна школа`) lasts eight years; the first four years usually have one `учитељица` or `учитељ`, and after that each subject has its own `професор` or `наставник`.

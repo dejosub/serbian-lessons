@@ -24,3 +24,7 @@
 | I don’t understand. Slowly, please. | Не разумем. Полако, молим. · Ne razumem. Polako, molim. | 12 |
 | Can you help me? (informal) | Можеш ли да ми помогнеш? · Možeš li da mi pomogneš? | 12 |
 | Of course! | Наравно! · Naravno! | 12 |
+| bird | птица · ptica | 12 |
+| night | ноћ · noć | 12 |
+| to hunt; to catch | ловити · loviti | 12 |
+| to bathe; to swim | купати се · kupati se | 12 |

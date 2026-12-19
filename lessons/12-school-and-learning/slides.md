@@ -157,6 +157,31 @@ She speaks fast once—slow her down: **Можете ли да поновите?
 
 ---
 
+# Песма · *Pesma*: Лепа протина кћи
+
+**Ђорђе Балашевић** · *Đorđe Balašević* — listen first, then read along.
+
+> Још сам био сасвим млад,<br>
+> неке барске птице сам ловио тад,<br>
+> кад је дошла да се купа<br>
+> лепа протина кћи.<br>
+> Није знала где сам ја,<br>
+> да је гледам кришом<br>
+> кроз трску и шаш,<br>
+> а преко реке<br>
+> ноћ је пала као плашт.
+
+**сасвим** — quite, completely · **барске птице** — marsh birds · **ловио** — hunted · **тад** — then<br>
+**дошла** — (she) came · **да се купа** — to bathe · **прота** — archpriest → **протина** — the archpriest’s<br>
+**кћи** = ћерка (old, poetic) · **кришом** — secretly · **кроз трску и шаш** — through the reeds and sedge<br>
+**преко реке** — across the river · **ноћ је пала** — night fell · **као плашт** — like a cloak
+
+Which verbs are **now** (гледам, купа) and which are **then** (био, ловио, дошла, знала, пала)? · **Да ли ти се свиђа песма?**
+
+<div class="latin-help"><b>Latin help:</b> Još sam bio sasvim mlad, / neke barske ptice sam lovio tad, / kad je došla da se kupa / lepa protina kći. / Nije znala gde sam ja, / da je gledam krišom / kroz trsku i šaš, / a preko reke / noć je pala kao plašt. · pesma (song) · Da li ti se sviđa pesma? (Do you like the song?)</div>
+
+---
+
 # Exit — without notes
 
 1. Name five things you use for learning.
